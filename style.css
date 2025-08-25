@@ -1,0 +1,301 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+nav .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  box-shadow: 0px 4px 8.7px 0px rgba(0, 0, 0, 0.2509803922);
+}
+nav .container .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .wrapper .mars {
+  margin-left: 100px;
+}
+nav .container .wrapper ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-right: 70px;
+}
+nav .container .wrapper ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+nav .container .wrapper ul li a {
+  text-decoration: none;
+  color: #BCAAAA;
+  transition: 0.3s ease-in-out;
+}
+nav .container .wrapper ul li a:hover {
+  color: #EF400F;
+}
+nav .container .wrapper ul .post {
+  width: 219px;
+  height: 63px;
+  color: #EF400F;
+  background-color: white;
+  border: 3px solid #EF400F;
+  margin-left: 15px;
+  margin-right: 15px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 24px;
+  transition: 0.3s ease-in-out;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+nav .container .wrapper ul .post:hover {
+  box-shadow: 0px 4px 17.9px 0px rgba(0, 0, 0, 0.2509803922);
+  color: white;
+  background-color: #EF400F;
+}
+
+.boshi .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 50px;
+  background-color: rgb(244, 244, 244);
+  position: relative;
+  z-index: -1;
+}
+.boshi .container .wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.boshi .container .wrapper .chap {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-right: 40px;
+}
+.boshi .container .wrapper .chap p {
+  color: #0D0C5C;
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.boshi .container .wrapper .markaz {
+  display: flex;
+  gap: 30px;
+}
+.boshi .container .wrapper .markaz .left input {
+  width: 386px;
+  height: 63px;
+  background-color: black;
+  color: rgba(255, 255, 255, 0.7215686275);
+  outline: none;
+  border-radius: 20px;
+  border: none;
+  padding-left: 10px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.boshi .container .wrapper .markaz .right button {
+  width: 116px;
+  height: 63px;
+  background-color: #0D0D5B;
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+  border: none;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.boshi .container .wrapper .ong {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 60px;
+}
+.boshi .container .wrapper .ong p {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #EF400F;
+}
+
+.orta .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 100px;
+  padding-bottom: 50px;
+  background-color: rgb(244, 244, 244);
+}
+.orta .container .wrapper {
+  display: flex;
+}
+.orta .container .wrapper .cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.orta .container .wrapper .cards .card {
+  justify-content: center !important;
+  flex-direction: column;
+  width: 290px;
+  height: 290px;
+  border-radius: 30px;
+  border: none;
+  text-align: center;
+  background-color: white;
+  transition: 0.3s ease-in-out;
+}
+.orta .container .wrapper .cards .card:hover {
+  box-shadow: 0px 4px 13.3px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.orta .container .wrapper .cards .card .bir {
+  width: 184px;
+  height: 128px;
+  margin-top: 30px;
+}
+.orta .container .wrapper .cards .card .ikki {
+  width: 135px;
+  height: 135px;
+  margin-top: 20px;
+}
+.orta .container .wrapper .cards .card .uch {
+  width: 123px;
+  height: 123px;
+  margin-top: 30px;
+}
+.orta .container .wrapper .cards .card .tort {
+  width: 184px;
+  height: 154px;
+  margin-top: 0px;
+}
+.orta .container .wrapper .cards .card .besh {
+  width: 152px;
+  height: 152px;
+}
+.orta .container .wrapper .cards .card .olti {
+  width: 201px;
+  height: 147px;
+}
+.orta .container .wrapper .cards .card .yetti {
+  width: 154px;
+  height: 154px;
+}
+.orta .container .wrapper .cards .card .sakkiz {
+  width: 171px;
+  height: 149px;
+  margin-top: 5px;
+}
+.orta .container .wrapper .cards .card .toqqiz {
+  width: 125px;
+  height: 125px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+.orta .container .wrapper .cards .card .on {
+  width: 128px;
+  height: 128px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+.orta .container .wrapper .cards .card .onbir {
+  width: 165px;
+  height: 155px;
+}
+.orta .container .wrapper .cards .card .onikki {
+  width: 140px;
+  height: 140px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.orta .container .wrapper .cards .card .rug {
+  color: black;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.orta .container .wrapper .cards .card .coin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  color: rgba(0, 0, 0, 0.6705882353);
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.orta .container .wrapper .cards .card .soni {
+  color: rgba(0, 0, 0, 0.7490196078);
+  font-weight: 300;
+  font-style: light;
+  font-size: 13px;
+  margin-top: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.orta .container .wrapper .cards .card .sonii {
+  color: rgba(0, 0, 0, 0.7490196078);
+  font-weight: 300;
+  font-style: light;
+  font-size: 12px;
+  margin-top: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+footer .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  border: 1px solid rgba(188, 170, 170, 0.3098039216);
+  box-shadow: 0px 4px 17.9px 0px rgba(0, 0, 0, 0.2509803922);
+}
+footer .container .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+footer .container .wrapper p {
+  margin-left: 100px;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+footer .container .wrapper a {
+  color: black;
+  margin-right: 100px;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}/*# sourceMappingURL=style.css.map */
